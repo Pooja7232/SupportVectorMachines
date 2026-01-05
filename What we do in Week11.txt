@@ -1,0 +1,11 @@
+=======Day-01========
+
+1. Support Vector Machines
+	- Introduction
+	- Soft Margin & Hard Margin
+	- SVM Math Intuition
+	- Cost Function
+	- Support Vector Regression
+	- SVM Kernels
+	- Implementation of the SVM Kernel
+	- Support Vector Classifiers
